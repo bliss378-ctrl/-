@@ -15,11 +15,11 @@
 - PWA manifest 및 service worker
 
 ## GitHub Pages
-Repository Settings > Pages > Build and deployment에서 Source를 "Deploy from a branch"로 선택하고 Branch \`main\`, Folder \`/(root)\`를 선택합니다.
+Repository Settings > Pages > Build and deployment에서 Source를 "Deploy from a branch"로 선택하고 Branch `main`, Folder `/(root)`를 선택합니다.
 
 ## Supabase 설정
 1. Supabase 프로젝트를 생성합니다.
-2. SQL Editor에서 \`supabase/schema.sql\` 전체를 한 번 실행합니다.
+2. SQL Editor에서 `supabase/schema.sql` 전체를 한 번 실행합니다.
 3. Authentication > URL Configuration에서 배포된 GitHub Pages URL을 Site URL / Redirect URL에 추가합니다.
 4. 앱의 설정 > 부부 공동 동기화에서 Project URL 및 anon/publishable key를 입력합니다.
 5. 두 사람이 각각 계정을 만든 후 한 사람이 공동 가계부를 생성하고 초대 코드를 공유합니다.
