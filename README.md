@@ -15,7 +15,7 @@
 - PWA manifest 및 service worker
 
 ## GitHub Pages
-Repository Settings > Pages > Build and deployment에서 Source를 "Deploy from a branch"로 선택하고 Branch `main`, Folder `/(root)`를 선택합니다.
+Repository Settings > Pages > Build and deployment에서 Source를 "GitHub Actions"로 선택합니다. main 브랜치에 push되면 Actions가 자동 배포합니다.
 
 ## Supabase 설정
 1. Supabase 프로젝트를 생성합니다.
